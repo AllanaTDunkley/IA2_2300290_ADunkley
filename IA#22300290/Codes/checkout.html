@@ -1,0 +1,80 @@
+<!--
+    Student:Allana Dunkley
+    ID:2300290
+    Individual Assignment #2 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Individual Assessment</title>
+    <link rel="stylesheet" href="../css/style.css" type="text/css">
+    <script type="text/javascript" src="../java/java.js" defer></script>
+    <script type="text/javascript" src="../java/checkout.js" defer></script>
+</head>
+<body>
+    <main>
+     <nav class="navbar">
+        <img src="../Assets/logo.jpg" class="logo" alt="logo">
+     <ul>
+         <li><a href="index.html">Home</a></li>
+         <li><a href="about.html">About Us</a></li>
+         <li><a href="products.html">Products</a></li>
+         <li><a href="contact.html">Contact</a></li>
+         <li><a href="login.html">Login</a></li>
+         <li><a href="cart.html">Cart</a></li>
+         <li><a href="checkout.html">Checkout</a></li>
+     </ul> 
+    </nav>
+     <br>
+     <h5>WELCOME TO KHILAUNE GAGE. THE STORE THAT BRING YOU QUALITY TOYS FOR YOUR CHILDREN.</h5>
+
+     <h5>Checkout</h5>
+
+    <h5>Order Summary</h5>
+    <div id="checkoutList"> </div>
+    <div id="checkoutsummary" class="summary"></div>
+
+    <button onclick="confirmOrder()">Confirm</button>
+
+    <form id="shippingForm" class="hidden">
+        <h2>Shipping Information</h2>
+
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="customer@email.com">
+
+        <label>Address</label>
+        <input type="text" placeholder="Enter your address" required>
+
+        <label>Amount Being Paid</label>
+        <input type="number" placeholder="Enter amount" required>
+
+        <label>Payment Method</label>
+        <select required>
+            <option value="">Select Payment Method</option>
+            <option value="bank">Bank Transfer</option>
+            <option value="credit">Cash on Delivery</option>
+        </select>
+        <label>Receipt ID Number</label>
+        <input type="text" placeholder="RCPT:"required>
+
+        <button type="submit">Submit Order</button>
+        </form>
+
+    </form>
+    <button onclick="cancelOrder()">Cancel</button>
+    <br>
+    <a href="products.html"><button>Close</button></a>
+    </main>
+</body>
+<div class="footer">
+   <br>
+   <a href="contact.html"><button class="button">Click me for socials</button></a>
+   <br><br>
+   <p class="right">&copy; Allana Dunkley 2025. All rights reserved.</p>
+</div>
+</html>

@@ -1,0 +1,186 @@
+<!--
+    Student:Allana Dunkley
+    ID:2300290
+    Individual Assignment #2 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Individual Assessment</title>
+    <link rel="stylesheet" href="../css/style.css" type="text/css">
+    <script type="text/javascript" src="../java/java.js" defer></script>
+</head>
+<body>
+    <main>
+     <nav class="navbar">
+        <img src="../Assets/logo.jpg" class="logo" alt="logo">
+     <ul>
+         <li><a href="index.html">Home</a></li>
+         <li><a href="about.html">About Us</a></li>
+         <li><a href="products.html">Products</a></li>
+         <li><a href="contact.html">Contact</a></li>
+         <li><a href="login.html">Login</a></li>
+         <li><a href="cart.html">Cart</a></li>
+         <li><a href="checkout.html">Checkout</a></li>
+     </ul> 
+    </nav>
+      <br>
+     <h5>WELCOME TO KHILAUNE GAGE. THE STORE THAT BRING YOU QUALITY TOYS FOR YOUR CHILDREN.</h5>
+
+    <h1 class="title">Our Products</h1>
+    <div class="product-container">
+
+    <!-- Robots -->
+    <div class="product-card">
+        <h3 class="product-name">Robots Set</h3>
+        <p class="price" id="price" >$2500.00</p>
+        <img src="../Assets/eric-krull-Ejcuhcdfwrs-unsplash.jpg" class="product-img" id="image"  alt="Robot Set">
+        <div class="cartAmount">0</div>
+        <button class="cart-btn" 
+        onclick="addToCart('Robots Set', 2500, '../Assets/eric-krull-Ejcuhcdfwrs-unsplash.jpg', this)">Add to Cart</button>
+         <button class="delete-btn"
+        onclick="deleteFromCart('Robots Set', this)"> Delete From Cart </button>
+    </div>
+
+    <!-- White Car -->
+    <div class="product-card">
+        <h3 class="product-name" >White Car</h3>
+        <p class="price" id="price" >$1500.00</p>
+        <img src="../Assets/giorgio-trovato-p0OlRAAYXLY-unsplash.jpg" class="product-img" id="image"  alt="White Car">
+        <div class="cartAmount">0</div>
+        <button class="cart-btn" 
+                onclick="addToCart('White Car', 1500, '../Assets/giorgio-trovato-p0OlRAAYXLY-unsplash.jpg',this)">
+            Add to Cart
+        </button>
+         <button class="delete-btn"
+        onclick="deleteFromCart('White Car', this)">
+        Delete From Cart
+    </button>
+    </div>
+
+    <!--Mega Robots -->
+    <div class="product-card">
+        <h3 class="product-name">Mega Robot</h3>
+        <p class="price" id="price" >$4000.00</p>
+        <img src="../Assets/jeffery-ho-horDgLA2lek-unsplash.jpg" class="product-img"  id="image" alt="Mega Robots">
+        <div class="cartAmount">0</div>
+        <button class="cart-btn" 
+                onclick="addToCart('Mega Robot', 4000, '../Assets/jeffery-ho-horDgLA2lek-unsplash.jpg',this)">
+            Add to Cart
+        </button>
+         <button class="delete-btn"
+        onclick="deleteFromCart('Mega Robot', this)">
+        Delete From Cart
+        </button>
+    </div>
+    <!-- Stegosaurus -->
+    <div class="product-card">
+        <h3 class="product-name">Stegosaurus</h3>
+        <p class="price" id="price" >$2000.00</p>
+        <img src="../Assets/lucas-george-wendt-yxZjTv30tl8-unsplash.jpg" class="product-img" id="image" alt="Stegosaurus">
+        <div class="cartAmount">0</div>
+        <button class="cart-btn" 
+                onclick="addToCart('Stegosaurus', 2000, '../Assets/lucas-george-wendt-yxZjTv30tl8-unsplash.jpg', this)">
+            Add to Cart
+        </button>
+         <button class="delete-btn"
+        onclick="deleteFromCart('Stegosaurus', this)">
+        Delete From Cart
+        </button>
+    </div>
+
+    <!-- Mini Dinosaurs Set -->
+    <div class="product-card">
+        <h3 class="product-name"> Mini Dinosaurs Set</h3>
+        <p class="price" id="price" >$1500.00</p>
+        <img src="../Assets/nate-dewaele-a_WdM0_T_Fs-unsplash.jpg" class="product-img" id="image" alt="Mini Dinosaurs Set">
+        <div class="cartAmount">0</div>
+        <button class="cart-btn" 
+                onclick="addToCart('Mini Dinosaurs Set', 1500, '../Assets/nate-dewaele-a_WdM0_T_Fs-unsplash.jpg', this)">
+            Add to Cart
+        </button>
+        <button class="delete-btn"
+        onclick="deleteFromCart('Mini Dinosaurs Set', this)">
+        Delete From Cart</button>
+    </div>
+
+    <!-- Mini Tractor -->
+    <div class="product-card">
+        <h3 class="product-name">Mini Tractor</h3>
+        <p class="price"id="price"  >$1000.00</p>
+        <img src="../Assets/nguyen-bui-_JEEhPxTcOA-unsplash.jpg" class="product-img" id="image" alt="Mini Tractor">
+        <div class="cartAmount">0</div>
+        <button class="cart-btn" 
+                onclick="addToCart('Mini Tractor', 1000, '../Assets/nguyen-bui-_JEEhPxTcOA-unsplash.jpg', this)">
+            Add to Cart
+        </button>
+         <button class="delete-btn"
+        onclick="deleteFromCart('Mini Tractor', this)">
+        Delete From Cart</button>
+    </div>
+    <!-- Triceratops -->
+    <div class="product-card">
+        <h3 class="product-name">Triceratops</h3>
+        <p class="price" id="price"  >$1500.00</p>
+        <img src="../Assets/pexels-cup-of-couple-8014591.jpg" class="product-img" id="image" alt="Triceratops">
+        <div class="cartAmount">0</div>
+        <button class="cart-btn" 
+                onclick="addToCart('Triceratops', 1500, '../Assets/pexels-cup-of-couple-8014591.jpg', this)">
+            Add to Cart
+        </button>
+         <button class="delete-btn"
+          onclick="deleteFromCart('Triceratops', this)">
+          Delete From Cart
+    </button>
+    </div>
+
+    <!-- Blue Sheep -->
+    <div class="product-card">
+        <h3 class="product-name">Blue Sheep</h3>
+        <p class="price" id="price" >$500.00</p>
+        <img src="../Assets/pexels-ingriddietrich-1362595 (1).jpg" class="product-img" id="image" alt="Blue Sheep">
+        <div class="cartAmount">0</div>
+        <button class="cart-btn" 
+                onclick="addToCart('Blue Sheep', 500, '../Assets/pexels-ingriddietrich-1362595 (1).jpg', this)">
+            Add to Cart
+        </button>
+         <button class="delete-btn"
+        onclick="deleteFromCart('Blue Sheep', this)">
+        Delete From Cart
+        </button>
+    </div>
+
+    <!--Block Set -->
+    <div class="product-card">
+        <h3 class="product-name">Block Set</h3>
+        <p class="price" id="price" >$4000.00</p>
+        <img src="../Assets/pexels-mikhail-nilov-8923957.jpg" class="product-img" id="image" alt="Block Set">
+        <div class="cartAmount">0</div>
+        <button class="cart-btn" 
+                onclick="addToCart('Block Set', 4000, '../Assets/pexels-mikhail-nilov-8923957.jpg', this)">
+            Add to Cart
+        </button>
+         <button class="delete-btn"
+        onclick="deleteFromCart('Block Set', this)">
+        Delete From Cart
+        </button>
+    </div>
+    <a href="cart.html"><button class="viewcartbutton"> View Cart</button></a>
+
+</div>
+
+
+</body>
+</html>
+
+     </main>
+</body>
+<div class="footer">
+   <br>
+   <a href="contact.html"><button class="button">Click me for socials</button></a>
+   <br><br>
+   <p class="right">&copy;Allana Dunkley 2025. All rights reserved.</p>
+</div>
+</html>
